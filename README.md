@@ -60,5 +60,5 @@
 <p align="center"><sub>KEEP THE SIGNAL MOVING</sub></p>
 <h2 align="center">Make something worth noticing.</h2>
 <p align="center">I like working with people who care about craft, context, and shipping useful things.</p>
-<p align="center"><a href="https://github.com/kshah123919">Connect on GitHub</a></p>
+
 
