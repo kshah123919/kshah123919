@@ -8,7 +8,7 @@
 | Building useful things | Current signal |
 | :--- | :--- |
 | Computer Engineering undergraduate | Class of 2028 |
-| Full-stack development and problem solving | 
+| Full-stack development and problem solving | GSSoC’26 · NSOC’26 |
 | Thoughtful collaboration and useful open source | MERN · TypeScript · Java |
 
 
