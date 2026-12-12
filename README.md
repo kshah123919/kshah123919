@@ -1,173 +1,64 @@
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Krish Shah — developer identity" /></p>
+<p align="center"><b>Full-Stack Developer · Open-Source Contributor</b><br/>Building useful things and sharing the work in public.<br/><a href="https://github.com/kshah123919">GitHub</a></p>
 
-<div align="center">
+<p align="center">· ─────────────── ·</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=220&section=header&text=KRISH%20SHAH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=60&animation=fadeIn"/>
+## Identity, with signal
 
-<a href="https://github.com/kshah123919">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Open+Source+Contributor;Problem+Solver;Building.+Learning.+Improving."/>
-</a>
+| Building useful things | Current signal |
+| :--- | :--- |
+| Computer Engineering undergraduate | Class of 2028 |
+| Full-stack development and problem solving | GSSoC’26 · NSOC’26 |
+| Thoughtful collaboration and useful open source | MERN · TypeScript · Java |
 
-<br/>
 
-<img src="https://img.shields.io/badge/Computer_Engineering-2028-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Open_Source-Contributor-8B5CF6?style=for-the-badge"/>
+<p align="center">· ─────────────── ·</p>
 
-</div>
+## What moves the work
 
----
+<img src="assets/focus.svg" width="100%" alt="What moves the work" />
 
-## ⚡ Developer Overview
+<p align="center"><sub>Building, learning and contributing.</sub></p>
 
-<table width="100%">
-<tr>
-<td width="65%" valign="middle">
+<p align="center">· ─────────────── ·</p>
 
-<h3>Hey, I'm Krish.</h3>
+## The tools behind the signal
 
-Computer Engineering undergraduate graduating in 2028, passionate about software engineering, full-stack development and problem solving.
+<img src="assets/stack.svg" width="100%" alt="The tools behind the signal" />
 
-- Building full-stack applications using MERN.
-- Practicing Data Structures and Algorithms in Java.
-- Contributing to open-source projects.
-- Exploring backend development and scalable applications.
+<p align="center"><sub>Chosen for the work, not the trend.</sub></p>
 
-</td>
-<td width="35%" align="center">
+<p align="center">· ─────────────── ·</p>
 
-<img src="https://avatars.githubusercontent.com/u/219538045?v=4" width="165"/>
+## Built, shipped, shared
 
-<br/>
+<img src="assets/projects.svg" width="100%" alt="Built, shipped, shared" />
 
-<strong>KRISH SHAH</strong>
+<img src="assets/timeline.svg" width="100%" alt="Project journey" />
 
-<br/>
+| Knowledge Vault | Dev Dashboard |
+| :--- | :--- |
+| Organize and manage learning resources and collections. | Track coding sessions and developer progress. |
+| MERN · TypeScript | React · TypeScript · Tailwind |
+| [Live demo](https://knowledge-vault-taupe-six.vercel.app) | [GitHub profile](https://github.com/kshah123919) |
 
-<sub>Developer · Contributor · Learner</sub>
 
-</td>
-</tr>
-</table>
+<p align="center">· ─────────────── ·</p>
 
----
+## Momentum, made visible
 
-## ◈ Technical Arsenal
+<img src="assets/momentum.svg" width="100%" alt="Momentum, made visible" />
 
-<div align="center">
+<p align="center">· ─────────────── ·</p>
 
-### Programming Languages
+## The trail behind the work
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark"/>
+<img src="assets/trail.svg" width="100%" alt="The trail behind the work" />
 
-### Frontend Development
+<p align="center">· ─────────────── ·</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
-
-### Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
-
-### Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark"/>
-
-</div>
-
----
-
-## ◈ Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>📚 Knowledge Vault</h3>
-
-<img src="https://img.shields.io/badge/STATUS-DEPLOYED-22C55E?style=flat-square"/>
-
-A full-stack platform for organizing learning resources, managing collections and tracking personal knowledge.
-
-<strong>Tech Stack</strong>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb&theme=dark"/>
-
-<br/><br/>
-
-<a href="https://github.com/kshah123919/Knowledge-Vault">
-<img src="https://img.shields.io/badge/Source_Code-18181B?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://knowledge-vault-taupe-six.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📊 Dev Dashboard</h3>
-
-<img src="https://img.shields.io/badge/STATUS-DEPLOYED-22C55E?style=flat-square"/>
-
-A developer productivity dashboard for tracking coding sessions, monitoring progress and visualizing activity.
-
-<strong>Tech Stack</strong>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,ts,tailwind&theme=dark"/>
-
-<br/><br/>
-
-<a href="https://github.com/kshah123919?tab=repositories">
-<img src="https://img.shields.io/badge/View_Repositories-18181B?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-
----
-
-## ◈ Language Distribution
-
-<div align="center">
-
-<img width="100%" src="https://www.gitskins.com/api/section/stack?username=kshah123919&theme=github-dark&mode=dark" alt="Language distribution"/>
-
-</div>
-
----
-
-## ◈ Currently Focused On
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center">☕<br/><strong>Java & DSA</strong></td>
-<td align="center">⚛️<br/><strong>Full Stack</strong></td>
-<td align="center">⚙️<br/><strong>Backend</strong></td>
-<td align="center">🌐<br/><strong>Open Source</strong></td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-<h2>Let's Build Something Meaningful.</h2>
-
-</a>
-
-<br/><br/>
-
-<sub>Always learning. Always building.</sub>
-
-
-
-</div>
+<p align="center"><sub>KEEP THE SIGNAL MOVING</sub></p>
+<h2 align="center">Make something worth noticing.</h2>
+<p align="center">I like working with people who care about craft, context, and shipping useful things.</p>
+<p align="center"><a href="https://github.com/kshah123919">Connect on GitHub</a></p>
 
