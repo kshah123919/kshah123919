@@ -107,7 +107,7 @@ A full-stack platform for organizing learning resources, managing collections an
 
 <h3>📊 Dev Dashboard</h3>
 
-<img src="https://img.shields.io/badge/PROJECT-Development-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-DEPLOYED-22C55E?style=flat-square"/>
 
 A developer productivity dashboard for tracking coding sessions, monitoring progress and visualizing activity.
 
