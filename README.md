@@ -128,57 +128,6 @@ A developer productivity dashboard for tracking coding sessions, monitoring prog
 </tr>
 </table>
 
----
-
-## ◈ Open Source Journey
-
-<table width="100%">
-<tr>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/GSSoC-2026-F97316?style=for-the-badge"/>
-
-<h3>GirlScript Summer of Code</h3>
-
-Open Source Contributor
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://img.shields.io/badge/NSOC-2026-6366F1?style=for-the-badge"/>
-
-<h3>NSOC</h3>
-
-Open Source Contributor
-
-</td>
-</tr>
-</table>
-
-
-
----
-
-## ◈ Experience & Community
-
-<table width="100%">
-<tr>
-<td width="15%" align="center">
-
-<img src="https://img.shields.io/badge/GFG-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-
-</td>
-<td>
-
-<strong>GeeksforGeeks Campus Mantri</strong>
-
-<br/>
-
-Community engagement, technical learning and student development initiatives.
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -213,15 +162,13 @@ Community engagement, technical learning and student development initiatives.
 
 <h2>Let's Build Something Meaningful.</h2>
 
-<a href="https://github.com/kshah123919">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
 <sub>Always learning. Always building.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=110&section=footer"/>
+
 
 </div>
 
