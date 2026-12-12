@@ -1,156 +1,116 @@
+```
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:8B5CF6,100:EC4899&height=250&section=header&text=Hi%20There,%20I'm%20Krish%20%F0%9F%91%8B&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Open%20Source%20Contributor%20•%20Problem%20Solver%20•%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+Impactful+Software+%F0%9F%9A%80;Open+Source+Contributor+%F0%9F%8C%8D;Full+Stack+Developer+%F0%9F%92%BB;Always+Learning+Something+New+%F0%9F%93%9A" alt="Typing SVG" />
-
-<br>
-
-<a href="https://github.com/kshah123919">
-  <img src="https://img.shields.io/github/followers/kshah123919?label=Follow&style=for-the-badge&color=3B82F6&logo=github" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=kshah123919&label=Profile%20Views&color=8B5CF6&style=for-the-badge" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-## 🧑‍💻 About Me
-
-<img align="right" width="260" src="https://raw.githubusercontent.com/aditya-fyi/aditya-fyi/master/gifs/Coding.gif">
-
-<table>
-<tr><td><b>🎓 Education</b></td><td>B.Tech, Computer Engineering</td></tr>
-<tr><td><b>💼 Role</b></td><td>Full Stack Developer</td></tr>
-<tr><td><b>🎯 Focus</b></td><td>Open Source · Problem Solving · Modern Web Development</td></tr>
-<tr><td><b>💬 Ask Me About</b></td><td>React · JavaScript · Java · Git · Open Source</td></tr>
-<tr><td><b>🚀 Fun Fact</b></td><td>I enjoy turning ideas into products</td></tr>
-</table>
-
-<br clear="both"/>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-<br>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<br>
-
-**Frontend**
-<br>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-
-<br>
-
-**Tools & Platforms**
-<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-## 🌱 Current Focus
-
-<div align="center">
-
-| 🌍 | 💡 | 🤝 |
-|:---:|:---:|:---:|
-| **Open Source**<br>Contributing to real-world projects | **Clean Code**<br>Writing maintainable software | **Collaboration**<br>Solving problems with others |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-## 🚀 Featured Projects
-
-<div align="center">
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="64%" valign="middle">
+<h1>Krish Shah</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-### 🛡️ Dev Guardian AI
-AI-powered productivity companion that helps users plan, prioritize, and complete tasks before deadlines.
-
-<img src="https://img.shields.io/badge/AI-Powered-3B82F6?style=flat-square"/> <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square"/>
-
+<p><a href="https://github.com/kshah123919">GitHub</a></p>
 </td>
-<td width="50%" valign="top">
-
-### 📊 Dev Dashboard
-A modern developer dashboard to organize coding sessions, projects, and productivity — all in one place.
-
-<img src="https://img.shields.io/badge/Responsive-Mobile%20%26%20Desktop-22C55E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Status-Active-success?style=flat-square"/>
-
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/219538045?v=4" width="180" alt="Krish Shah GitHub avatar" />
 </td>
 </tr>
 </table>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>427 contributions · 208 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>19</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>427</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Krish Shah GitHub proof metrics" />
+</picture>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&repos=kshah123919%2FMailForge%2Ckshah123919%2FKnowledge-Vault%2Ckshah123919%2Fdemo-repo%2Ckshah123919%2Fdev-dashboard-backend&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&repos=kshah123919%2FMailForge%2Ckshah123919%2FKnowledge-Vault%2Ckshah123919%2Fdemo-repo%2Ckshah123919%2Fdev-dashboard-backend&v=recruiter-projects-1&mode=dark" width="100%" alt="Krish Shah selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/kshah123919/MailForge">MailForge</a></h3>
+<p>A selected public project.</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/kshah123919/MailForge">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/kshah123919/Knowledge-Vault">Knowledge-Vault</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/kshah123919/demo-repo">demo-repo</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/kshah123919/dev-dashboard-backend">dev-dashboard-backend</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Krish Shah technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>75% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=kshah123919&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219538045%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Krish Shah contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/kshah123919">GitHub</a></td>
+</tr>
+</table>
 
 
-## 🌐 3D Contribution Graph
-
-<div align="center">
-
-<!--
-  Requires the "3D Contribution Graph" GitHub Action (yoshi389111/github-profile-3d-contrib)
-  set up in this repo. Once it runs once, this image is self-hosted in your own
-  repo — no shared rate limits, no downtime.
--->
-<img src="https://raw.githubusercontent.com/kshah123919/kshah123919/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!--
-  To enable this animated snake eating your contribution graph, add the
-  "Snake" GitHub Action to this repo: https://github.com/Platane/snk
-  It auto-generates the SVG referenced below.
--->
-<img src="https://raw.githubusercontent.com/kshah123919/kshah123919/output/github-contribution-grid-snake.svg" width="100%"/>
-<!-- This "github-contribution-grid-snake.svg" (not the "-dark" version) uses GitHub's light palette, which shows up correctly on a white background -->
-
-
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=1&color=gradient" width="100%"/>
-
-
-<br>
-
-<div align="center">
-
-### 💭 Developer Philosophy
-
-> *"Code with purpose. Learn with curiosity. Build with consistency."*
-
-<br>
-
-**⭐ Thanks for visiting my profile — feel free to explore my repos and connect!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:3B82F6&height=150&section=footer" width="100%"/>
-
-</div>
+```
