@@ -155,13 +155,7 @@ Open Source Contributor
 </tr>
 </table>
 
-<div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3Akshah123919+is%3Amerged">
-<img src="https://img.shields.io/badge/Explore_Merged_Pull_Requests-8B5CF6?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
 
 ---
 
