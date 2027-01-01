@@ -5,10 +5,7 @@
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=kshah123919&mode=dark&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=kshah123919&mode=dark&v=2026-11-11" width="100%" alt="About Krish Shah: Open-source maintainer" />
-</picture>
+<img src="./assets/commit-metro/about.svg" width="100%" alt="About Krish Shah: Full-Stack Developer" />
 
 <a href="https://github.com/kshah123919/Dashboard-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kshah123919&i=0&r=Dashboard-Project&mode=dark&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kshah123919&i=0&r=Dashboard-Project&mode=dark&v=2026-11-11" width="49%" alt="Dashboard-Project: " /></picture></a> <a href="https://github.com/kshah123919/Knowledge-Vault"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=kshah123919&i=1&r=Knowledge-Vault&mode=dark&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=kshah123919&i=1&r=Knowledge-Vault&mode=dark&v=2026-11-11" width="49%" alt="Knowledge-Vault: " /></picture></a>
 
