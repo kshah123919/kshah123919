@@ -1,171 +1,43 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=220&section=header&text=KRISH%20SHAH&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=60&animation=fadeIn"/>
-
-<a href="https://github.com/kshah123919">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Open+Source+Contributor;Problem+Solver;Building.+Learning.+Improving."/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Computer_Engineering-2028-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Open_Source-Contributor-8B5CF6?style=for-the-badge"/>
+<img src="./assets/neon-skyline/hero.svg" width="100%" alt="Krish Shah — Full-Stack Developer and Agentic AI Developer">
 
 </div>
 
----
+## Contribution district
 
-## ⚡ Developer Overview
+<img src="./assets/neon-skyline/city.svg" width="100%" alt="Isometric skyline of the last 365 days of GitHub contributions">
 
-<table width="100%">
-<tr>
-<td width="65%" valign="middle">
+## GitHub signals
 
-<h3>Hey, I'm Krish.</h3>
+<img src="./assets/neon-skyline/stats.svg" width="100%" alt="Contribution count, public repositories, stars and followers">
 
-Computer Engineering undergraduate graduating in 2028, passionate about software engineering, full-stack development and problem solving.
+## Language skyline
 
-- Building full-stack applications using MERN.
-- Practicing Data Structures and Algorithms in Java.
-- Contributing to open-source projects.
-- Exploring backend development and scalable applications.
+<img src="./assets/neon-skyline/languages.svg" width="100%" alt="Programming language distribution by bytes in public original repositories">
 
-</td>
-<td width="35%" align="center">
+## Featured work
 
-<img src="https://avatars.githubusercontent.com/u/219538045?v=4" width="165"/>
-
-<br/>
-
-<strong>KRISH SHAH</strong>
-
-<br/>
-
-<sub>Developer · Contributor · Learner</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## ◈ Technical Arsenal
+<img src="./assets/neon-skyline/projects.svg" width="100%" alt="Featured projects: Knowledge Vault, Krikbuzz Live and Dev Dashboard">
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
-
-### Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
-
-### Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark"/>
+[Knowledge Vault](https://github.com/kshah123919/Knowledge-Vault) · [Live demo](https://knowledge-vault-taupe-six.vercel.app) &nbsp; | &nbsp; [Krikbuzz Live](https://github.com/kshah123919/krikbuzz-live) &nbsp; | &nbsp; [Dev Dashboard](https://github.com/kshah123919/Dashboard-Project)
 
 </div>
 
----
+## Currently building
 
-## ◈ Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3>📚 Knowledge Vault</h3>
-
-<img src="https://img.shields.io/badge/STATUS-DEPLOYED-22C55E?style=flat-square"/>
-
-A full-stack platform for organizing learning resources, managing collections and tracking personal knowledge.
-
-<strong>Tech Stack</strong>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb&theme=dark"/>
-
-<br/><br/>
-
-<a href="https://github.com/kshah123919/Knowledge-Vault">
-<img src="https://img.shields.io/badge/Source_Code-18181B?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://knowledge-vault-taupe-six.vercel.app">
-<img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=for-the-badge"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📊 Dev Dashboard</h3>
-
-<img src="https://img.shields.io/badge/STATUS-DEPLOYED-22C55E?style=flat-square"/>
-
-A developer productivity dashboard for tracking coding sessions, monitoring progress and visualizing activity.
-
-<strong>Tech Stack</strong>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,ts,tailwind&theme=dark"/>
-
-<br/><br/>
-
-<a href="https://github.com/kshah123919?tab=repositories">
-<img src="https://img.shields.io/badge/View_Repositories-18181B?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-
----
-
-## ◈ Language Distribution
+- Full-stack applications with React, TypeScript, Node.js, Express and MongoDB.
+- AI agents and developer tools with LangChain and LangGraph.
+- Problem-solving skills with Java and DSA.
+- Open-source projects and engineering fundamentals.
 
 <div align="center">
 
-<img width="100%" src="https://www.gitskins.com/api/section/stack?username=kshah123919&theme=github-dark&mode=dark" alt="Language distribution"/>
-
-</div>
-
----
-
-## ◈ Currently Focused On
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center">☕<br/><strong>Java & DSA</strong></td>
-<td align="center">⚛️<br/><strong>Full Stack</strong></td>
-<td align="center">⚙️<br/><strong>Backend</strong></td>
-<td align="center">🌐<br/><strong>Open Source</strong></td>
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-<h2>Let's Build Something Meaningful.</h2>
-
-</a>
-
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GITHUB-22183c?style=for-the-badge&logo=github&logoColor=9deaf2)](https://github.com/kshah123919)
+[![Repositories](https://img.shields.io/badge/PROJECTS-34214d?style=for-the-badge&logo=github&logoColor=c5afff)](https://github.com/kshah123919?tab=repositories)
 
 <sub>Always learning. Always building.</sub>
-
-
 
 </div>

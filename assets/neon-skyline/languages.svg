@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="279" viewBox="0 0 1160 279" role="img">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100c24"/><stop offset="1" stop-color="#21123b"/></linearGradient>
+  <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7b66e9"/><stop offset="1" stop-color="#60e9f2"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#a67fff" stop-opacity=".28"/><stop offset="1" stop-color="#22143c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5f438e"/><stop offset="1" stop-color="#231942"/></linearGradient>
+  <clipPath id="avatar"><circle cx="111" cy="107" r="63"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1158" height="277" rx="22" fill="url(#base)" stroke="#413362" stroke-width="1"/>
+<text x="37" y="38" font-family="Verdana, Geneva, sans-serif" font-size="13" fill="#88edf4" font-weight="700" text-anchor="start" letter-spacing="1.9">STACK / LANGUAGE SKYLINE</text><text x="37" y="63" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#b5abcf" font-weight="400" text-anchor="start" letter-spacing="0">Public, original repositories · language bytes</text><rect x="37" y="86" width="1086" height="138" rx="13" fill="#16112c" stroke="#493967" stroke-width="1"/><text x="580" y="148" font-family="Verdana, Geneva, sans-serif" font-size="18" fill="#cfc0ee" font-weight="500" text-anchor="middle" letter-spacing="0">Language distribution will appear after the first workflow run.</text><text x="580" y="180" font-family="Verdana, Geneva, sans-serif" font-size="13" fill="#9188af" font-weight="400" text-anchor="middle" letter-spacing="0">No percentages are estimated or fabricated.</text>
+</svg>
