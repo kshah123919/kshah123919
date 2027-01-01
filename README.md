@@ -1,42 +1,49 @@
 <div align="center">
 
-<img src="./assets/neon-skyline/hero.svg" width="100%" alt="Krish Shah — Full-Stack Developer ">
+# Krish Shah
+
+**Full-Stack Developer · Computer Engineering '28 · Open-Source Contributor**
+
+Building useful software, solving problems with Java, and getting better one commit at a time.
+
+[Projects](#selected-work) · [Live GitHub activity](#github-live-feed) · [Tech stack](#toolkit) · [All repositories](https://github.com/kshah123919?tab=repositories)
 
 </div>
 
-## Contribution district
+## Selected work
 
-<img src="./assets/neon-skyline/city.svg" width="100%" alt="Isometric skyline of the last 365 days of GitHub contributions">
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Knowledge Vault** | Save, organize and revisit learning resources with a MERN application. | [Code](https://github.com/kshah123919/Knowledge-Vault) · [Live demo](https://knowledge-vault-taupe-six.vercel.app) |
+| **Krikbuzz Live** | Real-time cricket scores, ball-by-ball updates and fan interaction using WebSockets. | [Code](https://github.com/kshah123919/krikbuzz-live) |
+| **Dev Dashboard** | A developer-focused productivity and activity dashboard. | [Code](https://github.com/kshah123919/Dashboard-Project) |
 
-## GitHub signals
+## GitHub live feed
 
-<img src="./assets/neon-skyline/stats.svg" width="100%" alt="Contribution count, public repositories, stars and followers">
+<!-- LIVE-PROFILE:START -->
+*Fetching today’s public GitHub activity on the first successful refresh...*
+<!-- LIVE-PROFILE:END -->
 
-## Language skyline
+## Toolkit
 
-<img src="./assets/neon-skyline/languages.svg" width="100%" alt="Programming language distribution by bytes in public original repositories">
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Java · JavaScript · TypeScript · Python |
+| Frontend | React · Vite · Tailwind CSS · HTML · CSS |
+| Backend | Node.js · Express · REST APIs · WebSockets |
+| Data | MongoDB · MySQL |
+| Workflow | Git · GitHub · VS Code · Postman |
 
-## Featured work
+## What I'm sharpening
 
-<img src="./assets/neon-skyline/projects.svg" width="100%" alt="Featured projects: Knowledge Vault, Krikbuzz Live and Dev Dashboard">
+- Building and deploying full-stack applications.
+- Data structures, algorithms and problem solving in Java.
+- Backend engineering and open-source collaboration.
+
+---
 
 <div align="center">
 
-[Knowledge Vault](https://github.com/kshah123919/Knowledge-Vault) · [Live demo](https://knowledge-vault-taupe-six.vercel.app) &nbsp; | &nbsp; [Krikbuzz Live](https://github.com/kshah123919/krikbuzz-live) &nbsp; | &nbsp; [Dev Dashboard](https://github.com/kshah123919/Dashboard-Project)
-
-</div>
-
-## Currently building
-
-- Full-stack applications with React, TypeScript, Node.js, Express and MongoDB.
-- Problem-solving skills with Java and DSA.
-- Open-source projects and engineering fundamentals.
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-22183c?style=for-the-badge&logo=github&logoColor=9deaf2)](https://github.com/kshah123919)
-[![Repositories](https://img.shields.io/badge/PROJECTS-34214d?style=for-the-badge&logo=github&logoColor=c5afff)](https://github.com/kshah123919?tab=repositories)
-
-<sub>Always learning. Always building.</sub>
+[GitHub profile](https://github.com/kshah123919) · [Explore my repositories](https://github.com/kshah123919?tab=repositories)
 
 </div>
