@@ -1,12 +1,11 @@
-name: Refresh animated developer profile
+name: Refresh Commit Metro introduction
 
 on:
   push:
     branches: [main]
     paths:
       - .github/workflows/update-skyline.yml
-      - scripts/live-profile.py
-      - scripts/profile-motion.py
+      - scripts/metro-about.py
   workflow_dispatch:
   schedule:
     - cron: '17 */6 * * *'
@@ -26,19 +25,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install animation renderer
-        run: python -m pip install 'Pillow>=11,<13'
-      - name: Refresh README and animated data visualization
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/live-profile.py
-      - name: Commit live profile only when data changes
+      - name: Refresh the personalized dark introduction card
+        run: python scripts/metro-about.py
+      - name: Commit if changed
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/profile-motion/contribution-district.gif
+          git add README.md
+          if [ -f assets/commit-metro/about.svg ]; then git add assets/commit-metro/about.svg; fi
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh animated developer profile"
+            git commit -m "chore: refresh Commit Metro introduction"
             git push
           fi
