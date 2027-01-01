@@ -1,4 +1,4 @@
-name: Refresh live developer profile
+name: Refresh animated developer profile
 
 on:
   push:
@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/update-skyline.yml
       - scripts/live-profile.py
+      - scripts/profile-motion.py
   workflow_dispatch:
   schedule:
     - cron: '17 */6 * * *'
@@ -25,17 +26,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Refresh native README content
+      - name: Install animation renderer
+        run: python -m pip install 'Pillow>=11,<13'
+      - name: Refresh README and animated data visualization
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/live-profile.py
-      - name: Commit live profile data if changed
+      - name: Commit live profile only when data changes
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add README.md assets/profile-motion/contribution-district.gif
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh live developer profile"
+            git commit -m "chore: refresh animated developer profile"
             git push
           fi

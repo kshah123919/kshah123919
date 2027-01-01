@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import urllib.parse
 import urllib.request
+import importlib.util
 
 USERNAME = "kshah123919"
 README = Path(__file__).resolve().parents[1] / "README.md"
@@ -138,57 +139,44 @@ def render(data,today):
     total=sum(days.values())
     week=sum(days.get(today-dt.timedelta(days=i),0) for i in range(7))
     active=sum(1 for n in days.values() if n>0)
-    stars=sum(r.get("stargazers_count",0) for r in repos)
     streak=last_streak(days,today)
     lines=[
-        "Live public GitHub data · rolling 365 days unless noted.",
+        "**Public GitHub activity · rolling 365 days**",
         "",
-        "| Contributions | Active days | Last 7 days | Current streak |",
+        "| Contributions | Active days | PR contributions | Public repositories |",
         "| :---: | :---: | :---: | :---: |",
-        f"| **{total:,}** | **{active}** | **{week}** | **{streak} days** |",
+        f"| **{total:,}** | **{active}** | **{collection.get('totalPullRequestContributions',0):,}** | **{len(repos)}** |",
         "",
-        f"**{len(repos)}** public repos · **{stars}** stars earned · **{followers}** followers",
+        f"{week} contributions in the last 7 days · {streak}-day current streak",
         "",
-        f"Contribution breakdown: **{collection.get('totalCommitContributions',0):,}** commits · **{collection.get('totalPullRequestContributions',0):,}** pull requests · **{collection.get('totalIssueContributions',0):,}** issues · **{collection.get('totalPullRequestReviewContributions',0):,}** reviews.",
+        "### Recently active projects",
         "",
-        "### Activity signal · last 28 days",
-        "",
-        "One cell per day, oldest to newest. Weekly groups show contribution totals.",
-        "",
-        "```text",
+        "| Repository | Latest push | Primary language |",
+        "| :--- | :--- | :--- |",
     ]
-    for i in range(3,-1,-1):
-        end=today-dt.timedelta(days=7*i)
-        start=end-dt.timedelta(days=6)
-        counts=[days.get(start+dt.timedelta(days=j),0) for j in range(7)]
-        def char(n): return "·" if n==0 else "░" if n<=2 else "▒" if n<=5 else "▓" if n<=10 else "█"
-        lines.append(f"{start:%d %b} – {end:%d %b}    {' '.join(map(char,counts))}    {sum(counts):>3} contributions")
-    lines += ["```","","• no activity · ░ 1–2 · ▒ 3–5 · ▓ 6–10 · █ 11+","",
-              "### Recent public activity",""]
+    for r in originals[:4]:
+        lines.append(f"| [{clean(r['name'])}]({repo_link(r['full_name'])}) | {(r.get('pushed_at') or '—')[:10]} | {clean(r.get('language') or '—')} |")
+    if not originals: lines.append("| No public original repositories available | — | — |")
+    lines += ["","<details>","<summary>More GitHub activity and language composition</summary>","","### Recent public activity",""]
     rows=event_rows(events)
     if rows:
         lines += ["| Date (UTC) | Activity | Repository |","| :--- | :--- | :--- |",*rows]
     elif events is None:
         lines += ["Public event feed temporarily unavailable. [View GitHub activity](https://github.com/"+USERNAME+"?tab=overview)."]
     else:
-        lines += ["No qualifying public events available in the current feed. [View GitHub activity](https://github.com/"+USERNAME+"?tab=overview)."]
-    lines += ["","### Recently updated original repositories","","| Repository | Last push | Primary language |","| :--- | :--- | :--- |"]
-    for r in originals[:MAX_REPOS]:
-        name=r["full_name"]
-        lines.append(f"| [{clean(r['name'])}]({repo_link(name)}) | {(r.get('pushed_at') or '—')[:10]} | {clean(r.get('language') or '—')} |")
-    if not originals:
-        lines.append("| No public original repositories available | — | — |")
-    lines += ["","### Language composition","","Across public, original repositories, measured by source bytes.",""]
+        lines += ["No qualifying recent public events. [View GitHub activity](https://github.com/"+USERNAME+"?tab=overview)."]
     size_total=sum(sizes.values())
+    lines+=["","### Language composition","","Source bytes in public original repositories.",""]
     if size_total:
-        lines+=["| Language | Share |","| :--- | ---: |"]
-        for name,count in sizes.most_common(6):
+        lines += ["| Language | Share |","| :--- | ---: |"]
+        for name,count in sizes.most_common(5):
             pct=count/size_total*100
             n=round(pct/5)
             lines.append(f"| {clean(name)} | `{'█'*n}{'░'*(20-n)}` **{pct:.1f}%** |")
-        other=sum(sizes.values())-sum(n for _,n in sizes.most_common(6))
+        other=size_total-sum(count for _,count in sizes.most_common(5))
         if other: lines.append(f"| Other | **{other/size_total*100:.1f}%** |")
-    else: lines.append("No language bytes available.")
+    else: lines.append("No original repository language bytes available.")
+    lines+=["","</details>"]
     return "\n".join(lines)+"\n"
 
 def replace_live(current,body,timestamp):
@@ -205,8 +193,22 @@ def main():
     if not token: raise SystemExit("GITHUB_TOKEN is required")
     now=dt.datetime.now(dt.timezone.utc)
     current=README.read_text(encoding="utf-8")
-    content=render(get_profile(token,now.date()),now.date())
-    next_content=replace_live(current,content,now.strftime("%Y-%m-%d %H:%M"))
+    data=get_profile(token,now.date())
+    content=render(data,now.date())
+    mod_path=Path(__file__).with_name("profile-motion.py")
+    spec=importlib.util.spec_from_file_location("profile_motion",mod_path)
+    motion=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(motion)
+    gif_path=README.parent / "assets" / "profile-motion" / "contribution-district.gif"
+    motion.gif(data[1],now.date(),gif_path)
+    begin="<!-- MOTION:START -->"
+    finish="<!-- MOTION:END -->"
+    if current.count(begin)!=1 or current.count(finish)!=1:
+        raise RuntimeError("Missing motion markers; refusing to rewrite README.")
+    before,rest=current.split(begin,1)
+    _,after=rest.split(finish,1)
+    current_with_motion=before+begin+'\n<img src="./assets/profile-motion/contribution-district.gif" width="100%" alt="Animated isometric district of real GitHub contributions over the last twelve weeks">\n'+finish+after
+    next_content=replace_live(current_with_motion,content,now.strftime("%Y-%m-%d %H:%M"))
     if next_content!=current:
         README.write_text(next_content,encoding="utf-8")
         print("Native README updated from public GitHub data.")
