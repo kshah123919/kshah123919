@@ -46,6 +46,7 @@ def customize_about(raw):
     if not any("Krish Shah" in (el.text or "") for el in root.iter()):
         raise ValueError("Unexpected profile")
     updated=re.sub(r"TypeScript developer\.", "Full-Stack Developer.", raw, flags=re.I)
+    updated=re.sub(r"\s*Working on krikbuzz-live right now\.", "", updated, flags=re.I)
     if "typescript developer" in updated.lower():
         raise ValueError("Subtitle replacement incomplete")
     validate(updated)
