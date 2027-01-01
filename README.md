@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/neon-skyline/hero.svg" width="100%" alt="Krish Shah — Full-Stack Developer and Agentic AI Developer">
+<img src="./assets/neon-skyline/hero.svg" width="100%" alt="Krish Shah — Full-Stack Developer ">
 
 </div>
 
