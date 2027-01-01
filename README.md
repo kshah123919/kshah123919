@@ -1,7 +1,4 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kshah123919"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=kshah123919&mode=dark&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=kshah123919&mode=dark&v=2026-11-11" width="100%" alt="Krish Shah's repositories as a metro map, one line per language" />
-</picture></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kshah123919"><img src="./assets/commit-metro/map.svg" width="100%" alt="Krish Shah’s animated repository metro map, one line per language" /></a>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
