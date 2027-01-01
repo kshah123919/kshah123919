@@ -29,7 +29,6 @@
 ## Currently building
 
 - Full-stack applications with React, TypeScript, Node.js, Express and MongoDB.
-- AI agents and developer tools with LangChain and LangGraph.
 - Problem-solving skills with Java and DSA.
 - Open-source projects and engineering fundamentals.
 
