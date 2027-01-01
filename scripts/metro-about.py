@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the user's free GitSkins intro card with a customized professional subtitle."""
+"""Refresh the user's exported Commit Metro map and personalized intro card."""
 from pathlib import Path
 import re
 import urllib.request
@@ -7,19 +7,30 @@ import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 README=ROOT/"README.md"
-DEST=ROOT/"assets/commit-metro/about.svg"
-URL="https://www.gitskins.com/api/section/metro-about?username=kshah123919&mode=dark&v=2026-11-11"
-LOCAL='<img src="./assets/commit-metro/about.svg" width="100%" alt="About Krish Shah: Full-Stack Developer" />'
-BLOCK=re.compile(r'<picture>\s*<source\b[^>]*srcset="https://www\.gitskins\.com/api/section/metro-about\?username=kshah123919[^"]*"[^>]*>\s*<img\b[^>]*src="https://www\.gitskins\.com/api/section/metro-about\?username=kshah123919[^"]*"[^>]*>\s*</picture>',re.S)
+OUT=ROOT/"assets/commit-metro"
+BASE="https://www.gitskins.com/api/section/"
+QUERY="?username=kshah123919&mode=dark&v=2026-11-11"
+ABOUT_LOCAL='<img src="./assets/commit-metro/about.svg" width="100%" alt="About Krish Shah: Full-Stack Developer" />'
+MAP_LOCAL='<img src="./assets/commit-metro/map.svg" width="100%" alt="Krish Shah’s animated repository metro map, one line per language" />'
 
-def customize(raw):
+def block(section):
+    url=re.escape(BASE+section+"?username=kshah123919")
+    return re.compile(r'<picture>\s*<source\b[^>]*srcset="'+url+r'[^"]*"[^>]*>\s*<img\b[^>]*src="'+url+r'[^"]*"[^>]*>\s*</picture>',re.S)
+
+def fetch(section):
+    req=urllib.request.Request(BASE+section+QUERY,headers={"User-Agent":"GitHub-Profile-Card-Refresh","Accept":"image/svg+xml"})
+    with urllib.request.urlopen(req,timeout=45) as response:
+        raw=response.read(2_000_001)
+    if len(raw)>2_000_000:
+        raise ValueError("Card unexpectedly large")
+    return raw.decode("utf-8")
+
+def validate(raw):
     if "<!DOCTYPE" in raw.upper() or "<!ENTITY" in raw.upper():
         raise ValueError("Unexpected SVG document type")
     root=ET.fromstring(raw)
     if root.tag!="{http://www.w3.org/2000/svg}svg":
         raise ValueError("Response is not an SVG card")
-    if not any("Krish Shah" in (el.text or "") for el in root.iter()):
-        raise ValueError("Unexpected profile")
     for el in root.iter():
         name=el.tag.rsplit("}",1)[-1].lower()
         if name in {"script","foreignobject"}:
@@ -28,30 +39,64 @@ def customize(raw):
             k=key.rsplit("}",1)[-1].lower()
             if k.startswith("on") or (k=="href" and not value.startswith(("data:image/","#"))):
                 raise ValueError("Unexpected active SVG attribute")
+    return root
+
+def customize_about(raw):
+    root=validate(raw)
+    if not any("Krish Shah" in (el.text or "") for el in root.iter()):
+        raise ValueError("Unexpected profile")
     updated=re.sub(r"TypeScript developer\.", "Full-Stack Developer.", raw, flags=re.I)
     if "typescript developer" in updated.lower():
         raise ValueError("Subtitle replacement incomplete")
-    ET.fromstring(updated)
+    validate(updated)
+    return updated
+
+def customize_map(raw):
+    root=validate(raw)
+    if "kshah123919" not in raw.lower():
+        raise ValueError("Unexpected map profile")
+    # Insert a real SVG rectangle behind the original artwork. Do not reserialize
+    # or recreate the SVG: its routes, train animation, station labels and
+    # embedded avatar remain exactly as returned by the template.
+    viewbox=root.attrib.get("viewBox","").replace(","," ").split()
+    if len(viewbox)==4:
+        x,y,w,h=map(float,viewbox)
+        if w<=0 or h<=0: raise ValueError("Invalid SVG viewBox")
+        dimensions=f'x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}"'
+    else:
+        dimensions='x="0" y="0" width="100%" height="100%"'
+    background=f'<rect id="commit-metro-dark-background" {dimensions} rx="16" fill="#11161d"/>'
+    start=re.search(r'<svg(?:\s[^>]*?)?>',raw,re.S)
+    if not start: raise ValueError("Could not locate SVG root")
+    updated=raw[:start.end()]+background+raw[start.end():]
+    validate(updated)
     return updated
 
 def main():
     readme=README.read_text(encoding="utf-8")
-    if "api/section/metro-map?username=kshah123919" not in readme or not (LOCAL in readme or BLOCK.search(readme)):
+    map_block=block("metro-map")
+    about_block=block("metro-about")
+    if not (MAP_LOCAL in readme or map_block.search(readme)):
         print("Commit Metro is no longer in use; skipping.")
         return
-    req=urllib.request.Request(URL,headers={"User-Agent":"GitHub-Profile-Card-Refresh","Accept":"image/svg+xml"})
-    with urllib.request.urlopen(req,timeout=45) as response:
-        raw=response.read(1_000_001)
-    if len(raw)>1_000_000:
-        raise ValueError("Card unexpectedly large")
-    updated=customize(raw.decode("utf-8"))
-    DEST.parent.mkdir(parents=True,exist_ok=True)
-    DEST.write_text(updated,encoding="utf-8")
-    if LOCAL not in readme:
-        readme,n=BLOCK.subn(LOCAL,readme,count=1)
-        if n!=1: raise ValueError("Introduction card no longer matches expected structure")
-        README.write_text(readme,encoding="utf-8")
-    print("Updated the dark Commit Metro introduction card.")
+    if not (ABOUT_LOCAL in readme or about_block.search(readme)):
+        print("The intro card is no longer in use; skipping.")
+        return
+    # Prepare both assets before writing anything, and only update our two
+    # expected card references in the README.
+    about=customize_about(fetch("metro-about"))
+    metro=customize_map(fetch("metro-map"))
+    if MAP_LOCAL not in readme:
+        readme,n=map_block.subn(MAP_LOCAL,readme,count=1)
+        if n!=1: raise ValueError("Map block no longer matches")
+    if ABOUT_LOCAL not in readme:
+        readme,n=about_block.subn(ABOUT_LOCAL,readme,count=1)
+        if n!=1: raise ValueError("Intro block no longer matches")
+    OUT.mkdir(parents=True,exist_ok=True)
+    (OUT/"about.svg").write_text(about,encoding="utf-8")
+    (OUT/"map.svg").write_text(metro,encoding="utf-8")
+    README.write_text(readme,encoding="utf-8")
+    print("Updated customized Commit Metro map and intro.")
 
 if __name__=="__main__":
     main()

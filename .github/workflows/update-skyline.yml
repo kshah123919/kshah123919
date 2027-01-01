@@ -1,4 +1,4 @@
-name: Refresh Commit Metro introduction
+name: Refresh Commit Metro cards
 
 on:
   push:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Refresh the personalized dark introduction card
+      - name: Refresh dark metro map and personalized introduction
         run: python scripts/metro-about.py
       - name: Commit if changed
         shell: bash
@@ -33,8 +33,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md
-          if [ -f assets/commit-metro/about.svg ]; then git add assets/commit-metro/about.svg; fi
+          if [ -d assets/commit-metro ]; then git add assets/commit-metro/*.svg; fi
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh Commit Metro introduction"
+            git commit -m "chore: refresh dark Commit Metro cards"
             git push
           fi
