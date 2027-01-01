@@ -18,4 +18,4 @@
 
 <a href="https://github.com/kshah123919">GitHub</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<sub>Commit Metro · every line is a language, every stop a project</sub>
